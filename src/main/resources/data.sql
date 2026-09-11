@@ -1,1 +1,1 @@
--- Initial Data Script
+SELECT 1;

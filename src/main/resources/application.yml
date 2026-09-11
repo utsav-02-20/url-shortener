@@ -1,1 +1,14 @@
-# Application Configuration
+spring:
+  profiles:
+    active: dev
+  application:
+    name: url-shortener
+
+app:
+  base-url: ${APP_BASE_URL:http://localhost:8080}
+  jwt:
+    secret: ${JWT_SECRET:404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000} # 24 hours
+  shortener:
+    default-ttl-days: ${DEFAULT_TTL_DAYS:30}
+    rate-limit-per-minute: ${RATE_LIMIT_PER_MINUTE:60}
